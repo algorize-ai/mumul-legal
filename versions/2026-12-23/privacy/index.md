@@ -1,17 +1,17 @@
 ---
 layout: default
 title: 무물 수능 개인정보처리방침
-description: "무물 수능 개인정보처리방침 (초안, 시행일 미정)"
-permalink: /versions/draft-input-validation/privacy/
-policy_version: "draft-input-validation"
-announced_at: "미정"
-effective_at: "미정"
+description: "무물 수능 개인정보처리방침 (시행일: 2026-12-23)"
+permalink: /versions/2026-12-23/privacy/
+policy_version: "2026-12-23"
+announced_at: "2026-12-23"
+effective_at: "2026-12-23"
 ---
 
 # 무물 수능 개인정보처리방침
 
-- 공고일: 미정 (초안)
-- 시행일: 미정 (초안)
+- 공고일: 2026년 12월 23일
+- 시행일: 2026년 12월 23일
 
 본 개인정보처리방침은 무물 수능(이하 "서비스")이 어떤 정보를 처리하고, 어떤 목적으로 사용하며, 얼마나 보관하고, 국외로 어떻게 이전하며, 이용자가 어떤 권리를 행사할 수 있는지 설명합니다. 본 방침을 확인했다는 사실 자체를 모든 개인정보 처리의 법적 근거로 삼지 않습니다.
 

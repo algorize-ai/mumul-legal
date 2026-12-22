@@ -10,23 +10,15 @@
 - 계정 및 데이터 삭제: `https://legal.justanswer.algorize-edu.com/privacy/#account-deletion`
 - 문서 목록: `https://legal.justanswer.algorize-edu.com/versions/`
 - 이용약관 사본: `https://legal.justanswer.algorize-edu.com/versions/2026-12-16/terms/`
-- 개인정보처리방침 사본: `https://legal.justanswer.algorize-edu.com/versions/2026-12-16/privacy/`
+- 개인정보처리방침 사본: `https://legal.justanswer.algorize-edu.com/versions/2026-12-23/privacy/`
 
 ## 현재 문서 상태
 
-문서 식별자, 공고일과 시행일은 `2026-12-16`으로 통일한다. 이전 식별자 `2026-09-16` 사본은 당시 동의받은 문서이므로 수정하지 않고 보존한다. 본문은 광고가 포함된 정식 서비스의 정책을 이용자용 문장으로 작성한다. 문구 확정과 실제 기능 활성화, 배포 및 이용자 동의 이력은 구분하여 확인한다.
+개인정보처리방침의 문서 식별자, 공고일과 시행일은 `2026-12-23`으로 통일한다. 이용약관은 바뀌지 않아 `2026-12-16` 판을 유지한다. 이전 식별자 `2026-09-16`과 `2026-12-16` 사본은 수정하지 않고 보존한다. 본문은 광고가 포함된 정식 서비스의 정책을 이용자용 문장으로 작성한다. 문구 확정과 실제 기능 활성화, 배포 및 이용자 동의 이력은 구분하여 확인한다.
 
 사용자 확인에 따라 배포 테스트용 과거 문서와 중복 초안은 정리했다. 과거 게시본은 Git 커밋 `bef2daf`에 보존돼 있다. 현재 페이지와 식별자별 사본은 permalink를 제외한 본문과 메타데이터가 같아야 한다.
 
 공개 본문에 문서 식별자를 별도로 표시할 필요는 없다. `policy_version`과 서버 동의 기록의 버전은 별개로 관리하며, 이 저장소의 변경만으로 서버 데이터가 갱신되지는 않는다.
-
-### 게시 전 초안: 입력 검증 방식 변경 고지
-
-입력 검증 목적과 업체(OpenAI, 실패 시 TypeSafe AI), 사진 원본 재전송을 개인정보처리방침에 반영하는 개정은 공고일·시행일과 식별자가 정해지지 않은 초안이다. 임시 식별자 `draft-input-validation`을 쓰며, 이 상태로 `main`에 반영하지 않는다. 이용약관은 바뀌지 않아 `2026-12-16` 판을 유지한다. 게시 전에 다음을 처리한다.
-
-- `privacy/index.md`와 사본의 `description`, `policy_version`, `announced_at`, `effective_at`, 본문 공고일·시행일을 확정값으로 바꾼다.
-- `versions/draft-input-validation/` 폴더 이름과 사본의 `permalink`, `versions/index.md`의 행, 이 README의 사본 URL과 현재 문서 상태를 확정 식별자로 바꾸고 이 절을 지운다.
-- 이 본문은 새 입력 검증과 사진 원본 재전송이 배포된 뒤의 처리를 설명한다. 새 서버를 상용에 배포하기 전에 시행되도록 일정을 맞추고, 실제 처리 방식과 본문이 일치하는지 확인한다.
 
 ## 문서 관리 및 운영 확인 사항
 
